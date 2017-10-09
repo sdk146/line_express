@@ -1,0 +1,70 @@
+{
+  "name": "@commitlint/test",
+  "version": "3.1.1",
+  "description": "test utilities for @commitlint",
+  "main": "lib/",
+  "private": true,
+  "scripts": {
+    "pretest": "dep-check",
+    "test": "ava -c 4",
+    "build": "cross-env NODE_ENV=production babel src --out-dir lib  --source-maps",
+    "watch": "babel src --out-dir lib --watch --source-maps",
+    "clean": "rimraf lib",
+    "prepublish": "npm run build"
+  },
+  "ava": {
+    "files": [
+      "src/**/*.test.js",
+      "!lib/**/*"
+    ],
+    "source": [
+      "src/**/*.js",
+      "!lib/**/*"
+    ],
+    "babel": "inherit",
+    "require": [
+      "babel-register"
+    ]
+  },
+  "babel": {
+    "presets": [
+      "babel-preset-commitlint"
+    ]
+  },
+  "xo": false,
+  "engines": {
+    "node": ">=4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marionebl/commitlint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marionebl/commitlint/issues"
+  },
+  "homepage": "https://github.com/marionebl/commitlint#readme",
+  "keywords": [
+    "conventional-changelog",
+    "commitlint",
+    "cli"
+  ],
+  "author": {
+    "name": "Mario Nebl",
+    "email": "hello@herebecode.com"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@marionebl/sander": "^0.6.1",
+    "execa": "^0.8.0",
+    "pkg-dir": "^2.0.0"
+  },
+  "devDependencies": {
+    "@commitlint/utils": "^3.1.1",
+    "ava": "0.22.0",
+    "babel-cli": "^6.26.0",
+    "babel-preset-commitlint": "^3.2.0",
+    "babel-register": "^6.26.0",
+    "cross-env": "^5.0.1",
+    "rimraf": "2.6.1"
+  }
+}

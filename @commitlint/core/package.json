@@ -63,6 +63,7 @@
   "license": "MIT",
   "devDependencies": {
     "@commitlint/utils": "^3.1.1",
+    "@commitlint/test": "^3.1.1",
     "ava": "0.22.0",
     "babel-cli": "^6.26.0",
     "babel-preset-commitlint": "^3.2.0",
