@@ -1,0 +1,31 @@
+{
+  "name": "@commitlint/config-angular-type-enum",
+  "version": "4.3.0",
+  "description": "Shareable commitlint config enforcing the angular commit convention types",
+  "scripts": {
+    "clean": "exit 0",
+    "pretest": "dep-check",
+    "start": "exit 0",
+    "test": "exit 0"
+  },
+  "xo": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marionebl/commitlint.git"
+  },
+  "keywords": [
+    "conventional-changelog",
+    "commitlint",
+    "commitlint-config",
+    "angular"
+  ],
+  "author": "Mario Nebl <hello@herebecode.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/marionebl/commitlint/issues"
+  },
+  "homepage": "https://github.com/marionebl/commitlint#readme",
+  "devDependencies": {
+    "@commitlint/utils": "^4.2.1"
+  }
+}

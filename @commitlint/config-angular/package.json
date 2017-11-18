@@ -27,5 +27,8 @@
   "homepage": "https://github.com/marionebl/commitlint#readme",
   "devDependencies": {
     "@commitlint/utils": "^4.2.1"
+  },
+  "dependencies": {
+    "@commitlint/config-angular-type-enum": "^4.3.0"
   }
 }
