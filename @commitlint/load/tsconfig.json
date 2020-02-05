@@ -14,6 +14,7 @@
     ],
     "references": [
         { "path": "../execute-rule" },
-        { "path": "../resolve-extends" }
+        { "path": "../resolve-extends" },
+        { "path": "../types" }
     ]
 }
